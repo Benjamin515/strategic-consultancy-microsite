@@ -1,0 +1,57 @@
+/* React Slick Carousel Custom Styles */
+
+.client-logos-carousel .slick-slider {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.client-logos-carousel .slick-list {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.client-logos-carousel .slick-list:focus {
+  outline: none;
+}
+
+.client-logos-carousel .slick-track {
+  position: relative;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+}
+
+.client-logos-carousel .slick-slide {
+  display: flex;
+  height: auto;
+  min-height: 1px;
+}
+
+.client-logos-carousel .slick-slide > div {
+  width: 100%;
+}
+
+/* Hide default arrows and dots */
+.client-logos-carousel .slick-arrow,
+.client-logos-carousel .slick-dots {
+  display: none !important;
+}
+
+/* Ensure smooth transitions */
+.client-logos-carousel .slick-track {
+  transition: transform 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (prefers-reduced-motion: reduce) {
+  .client-logos-carousel .slick-track {
+    transition: none;
+  }
+}
